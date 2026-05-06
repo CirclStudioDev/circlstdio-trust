@@ -1,0 +1,6 @@
+PRIVATE-*.md
+.DS_Store
+*.swp
+node_modules/
+.env
+.env.local
