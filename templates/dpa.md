@@ -41,15 +41,15 @@ Processor will:
 
 3.4 **Security.** Implement appropriate technical and organizational measures, described in **Schedule 2**, designed to ensure a level of security appropriate to the risk.
 
-3.5 **Subprocessing.** Engage Subprocessors only under written terms at least as protective as this DPA. The current Subprocessor list is at https://github.com/TheGrouchy/circlstdio-trust/blob/main/subprocessors.md. Processor will notify Controller at least **30 days** before adding or replacing a Subprocessor; Controller may object for reasonable cause.
+3.5 **Subprocessing.** Engage Subprocessors only under written terms at least as protective as this DPA. The current Subprocessor list is at https://github.com/CirclStudioDev/circlstdio-trust/blob/main/subprocessors.md. Processor will notify Controller at least **30 days** before adding or replacing a Subprocessor; Controller may object for reasonable cause.
 
 3.6 **Data Subject requests.** Promptly inform Controller of any request received from a Data Subject and assist Controller, by appropriate technical and organizational measures, to respond.
 
 3.7 **Cooperation.** Provide reasonable assistance to Controller for data protection impact assessments, prior consultations with supervisory authorities, and responses to regulatory inquiries.
 
-3.8 **Security Incident notification.** Notify Controller of a Security Incident affecting Controller's Personal Data **without undue delay and in any event no later than 24 hours** after becoming aware. The notification will include the information described in [`incident-response.md`](https://github.com/TheGrouchy/circlstdio-trust/blob/main/incident-response.md).
+3.8 **Security Incident notification.** Notify Controller of a Security Incident affecting Controller's Personal Data **without undue delay and in any event no later than 24 hours** after becoming aware. The notification will include the information described in [`incident-response.md`](https://github.com/CirclStudioDev/circlstdio-trust/blob/main/incident-response.md).
 
-3.9 **Deletion or return.** At the end of the Agreement, and at Controller's election, return or delete all Personal Data, except where retention is required by law. Processor's deletion practices are described at [`data-retention.md`](https://github.com/TheGrouchy/circlstdio-trust/blob/main/data-retention.md).
+3.9 **Deletion or return.** At the end of the Agreement, and at Controller's election, return or delete all Personal Data, except where retention is required by law. Processor's deletion practices are described at [`data-retention.md`](https://github.com/CirclStudioDev/circlstdio-trust/blob/main/data-retention.md).
 
 3.10 **Audits.** Make available the information necessary to demonstrate compliance with this DPA. Where written documentation is insufficient, Controller (or its appointed auditor) may, on reasonable prior notice and during business hours, conduct an audit, no more than once per twelve months absent a Security Incident or regulatory request, subject to confidentiality.
 
@@ -94,7 +94,7 @@ This DPA is effective on the Effective Date of the Agreement and remains in forc
 | **Categories of Personal Data** | Identifiers (name, email, phone), contact data, account and engagement metadata, content of communications, and any other Personal Data Controller transfers under the Agreement. |
 | **Sensitive Data** | Not requested. Controller agrees not to transfer special-category or sensitive Personal Data unless expressly authorized in writing, in which case enhanced controls in Schedule 2 apply. |
 | **Frequency** | Continuous for the duration of the engagement. |
-| **Retention** | As described in [`data-retention.md`](https://github.com/TheGrouchy/circlstdio-trust/blob/main/data-retention.md). |
+| **Retention** | As described in [`data-retention.md`](https://github.com/CirclStudioDev/circlstdio-trust/blob/main/data-retention.md). |
 | **Processor's status under CCPA** | Service Provider. |
 
 For SCC Annex I:
@@ -104,7 +104,7 @@ For SCC Annex I:
 
 ## Schedule 2 — Technical and organizational measures
 
-The measures below summarize the controls maintained by Processor. The full, version-controlled policy is at [`security-policy.md`](https://github.com/TheGrouchy/circlstdio-trust/blob/main/security-policy.md).
+The measures below summarize the controls maintained by Processor. The full, version-controlled policy is at [`security-policy.md`](https://github.com/CirclStudioDev/circlstdio-trust/blob/main/security-policy.md).
 
 | Control area | Implementation |
 |---|---|
@@ -118,10 +118,10 @@ The measures below summarize the controls maintained by Processor. The full, ver
 | **Change management** | Source-controlled code; reviewed deploys where the client environment supports it. |
 | **Confidentiality** | Personnel and subcontractors bound by written confidentiality before access. |
 | **Personnel training** | Annual security and privacy refresher; phishing-resistance practices. |
-| **Incident response** | Documented IR process; client notification within 24 hours of awareness; post-mortems. See [`incident-response.md`](https://github.com/TheGrouchy/circlstdio-trust/blob/main/incident-response.md). |
+| **Incident response** | Documented IR process; client notification within 24 hours of awareness; post-mortems. See [`incident-response.md`](https://github.com/CirclStudioDev/circlstdio-trust/blob/main/incident-response.md). |
 | **Data minimization** | Engagement-specific data only; least-privileged access in lieu of bulk export where possible. |
 | **Backup and recovery** | Source code and deliverables backed up via Git providers. We do not hold authoritative production data unless contracted. |
-| **Subprocessor management** | Public list at [`subprocessors.md`](https://github.com/TheGrouchy/circlstdio-trust/blob/main/subprocessors.md); 30-day change notice; contractual flow-down. |
+| **Subprocessor management** | Public list at [`subprocessors.md`](https://github.com/CirclStudioDev/circlstdio-trust/blob/main/subprocessors.md); 30-day change notice; contractual flow-down. |
 | **Insurance** | Commercial General Liability ≥ $1,000,000 per occurrence. |
 
 ---
